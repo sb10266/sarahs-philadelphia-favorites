@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <title>Sarah's Philadelphia Recs</title>
+ <link rel="stylesheet" href="./style.css">
+ <link href="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.css" rel="stylesheet">
+ <script src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script>
+</head>
+
+<body>
+ <div id="page-header">
+   <h1> 🍽Sarah's Philly Recs🍽 </h1>
+   <p>Click the markers to see restaurants I recommend and a short reason why I like them.</p>
+ </div>
+ <div id="legend">
+   <h2>Price Tier</h2>
+   <div class="legend-item">
+     <span class="legend-color price-1"></span>
+     <span>$</span>
+   </div>
+   <div class="legend-item">
+     <span class="legend-color price-2"></span>
+     <span>$$</span>
+   </div>
+   <div class="legend-item">
+     <span class="legend-color price-3"></span>
+     <span>$$$</span>
+   </div>
+ </div>
+ <div id="map-container"></div>
+ <script src="script.js"></script>
+</body>
+</html>
